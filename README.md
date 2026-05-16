@@ -1,3 +1,4 @@
+
 # 🔒 SecureExam - E2E Encrypted Examination Platform
 
 Full-stack secured online exam platform with **AES-256 encryption**, **fullscreen enforcement**, **3rd-party app detection**, and **comprehensive proctoring**.
@@ -50,3 +51,73 @@ client/   → React frontend (auth, dashboard, exam-taking, proctoring engine)
 
 ## Tech Stack
 React 18 • Node.js/Express • MongoDB • CryptoJS • JWT • Helmet • Fullscreen API
+
+
+# Secure Exam Platform
+
+A full-stack AI-powered online examination platform designed to conduct secure online exams with anti-cheating mechanisms and real-time monitoring.
+
+## Features
+
+- Secure student authentication
+- Webcam monitoring
+- Tab switching detection
+- Fullscreen enforcement
+- Real-time timer management
+- MCQ-based examination system
+- Admin dashboard
+- Responsive user interface
+- Automatic submission on malpractice detection
+
+## Tech Stack
+
+### Frontend
+- React.js
+- HTML
+- CSS
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Kusuma1506/Secure-Exam-Platform.git
+```
+
+### Install Dependencies
+
+```bash
+cd client
+npm install
+
+cd ../server
+npm install
+```
+
+### Run Project
+
+```bash
+cd ..
+npm run dev
+```
+
+## Future Enhancements
+
+- AI face detection
+- Voice monitoring
+- Live proctoring
+- Detailed analytics dashboard
+- Mobile support
+
+## Author
+
+Kusuma
+
